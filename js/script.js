@@ -57,7 +57,7 @@
       schedule_eyebrow: "Rooster & tarieven",
       schedule_title: "Lestijden per leeftijdsgroep",
       schedule_lead: "Vaste lessen op dinsdag en donderdag. Kies je leeftijdsgroep en meld je hieronder aan.",
-      schedule_start_date: "Lessen starten op 19 oktober 2026",
+      schedule_start_date: "Lessen starten op 5 januari 2027",
       tab_tue: "Dinsdag",
       tab_thu: "Donderdag",
       th_time: "Tijd",
@@ -174,7 +174,7 @@
       schedule_eyebrow: "Schedule & rates",
       schedule_title: "Class times by age group",
       schedule_lead: "Regular classes on Tuesday and Thursday. Pick your age group and sign up below.",
-      schedule_start_date: "Classes start October 19, 2026",
+      schedule_start_date: "Classes start January 5, 2027",
       tab_tue: "Tuesday",
       tab_thu: "Thursday",
       th_time: "Time",
@@ -316,7 +316,7 @@
   var monthFormatterNl = new Intl.DateTimeFormat("nl-NL", { month: "long", year: "numeric" });
   var monthFormatterEn = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric" });
 
-  var launchDateIso = "2026-10-19";
+  var launchDateIso = "2027-01-05";
   var schoolHolidays = [
     { start: "2026-10-10", end: "2026-10-18", nl: "Herfstvakantie", en: "Autumn break" },
     { start: "2026-12-19", end: "2027-01-03", nl: "Kerstvakantie", en: "Christmas break" }
