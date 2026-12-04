@@ -71,6 +71,8 @@
       cal_legend_tue: "Dinsdag &mdash; Modern/Jazz",
       cal_legend_thu: "Donderdag &mdash; Fusion",
       cal_legend_holiday: "Geen les",
+      cal_legend_start: "Eerste les: 5 januari",
+      cal_start_tag: "Start",
       cal_prev: "Vorige maand",
       cal_next: "Volgende maand",
 
@@ -210,6 +212,8 @@
       cal_legend_tue: "Tuesday &mdash; Modern/Jazz",
       cal_legend_thu: "Thursday &mdash; Fusion",
       cal_legend_holiday: "No class",
+      cal_legend_start: "First class: January 5",
+      cal_start_tag: "Start",
       cal_prev: "Previous month",
       cal_next: "Next month",
 
@@ -434,8 +438,19 @@
         if (weekday === 4) classes.push("class-day", "thu");
       }
       if (cellDate.toDateString() === today.toDateString()) classes.push("today");
+      var isStart = isoDate(cellDate) === launchDateIso;
+      if (isStart) {
+        classes.push("start-day");
+        cell.title = translations[currentLang].cal_legend_start;
+      }
       cell.className = classes.join(" ");
       cell.textContent = String(d);
+      if (isStart) {
+        var tag = document.createElement("span");
+        tag.className = "start-tag";
+        tag.textContent = translations[currentLang].cal_start_tag;
+        cell.appendChild(tag);
+      }
       grid.appendChild(cell);
     }
   }
