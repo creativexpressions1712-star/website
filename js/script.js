@@ -110,7 +110,7 @@
       contact_title: "Neem contact op",
       contact_lead: "Vragen over de lessen, workshops of samenwerkingen? Stuur een bericht.",
       contact_loc_title: "Locatie",
-      contact_loc_text: "Operetteweg 41",
+      contact_loc_text: "Operetteweg 41, 1323 VK Almere",
       contact_hours_title: "Lesdagen",
       contact_hours_text: "Dinsdag & donderdag, 10:00 &ndash; 21:00",
       contact_email_title: "E-mail",
@@ -121,6 +121,7 @@
       form_success_contact: "Bedankt voor je bericht! We reageren zo snel mogelijk.",
       share_label: "Deel deze pagina",
 
+      hero_kicker: "Christelijke dansschool in Almere",
       hero_badge: "Lessen starten 5 januari 2027 · Operetteweg 41",
       hero_h1_pre: "Dans met je",
       hero_h1_em: "hele hart",
@@ -251,7 +252,7 @@
       contact_title: "Get in touch",
       contact_lead: "Questions about classes, workshops or collaborations? Send us a message.",
       contact_loc_title: "Location",
-      contact_loc_text: "Operetteweg 41",
+      contact_loc_text: "Operetteweg 41, 1323 VK Almere",
       contact_hours_title: "Class days",
       contact_hours_text: "Tuesday & Thursday, 10:00 &ndash; 21:00",
       contact_email_title: "Email",
@@ -262,6 +263,7 @@
       form_success_contact: "Thanks for your message! We'll respond as soon as we can.",
       share_label: "Share this page",
 
+      hero_kicker: "Christian dance school in Almere",
       hero_badge: "Classes start January 5, 2027 · Operetteweg 41",
       hero_h1_pre: "Dance with your",
       hero_h1_em: "whole heart",

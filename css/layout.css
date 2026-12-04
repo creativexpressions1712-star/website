@@ -190,6 +190,16 @@ h1 em, h2 em {
   gap: clamp(3rem, 6vw, 4.5rem);
 }
 .hero-copy { flex: 1 1 480px; min-width: 0; }
+.hero-kicker {
+  margin: 0 0 1rem;
+  font-family: var(--font-body-display);
+  font-feature-settings: "locl" 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+}
 .hero-badge {
   display: inline-block;
   margin: 0 0 1.4rem;
@@ -212,7 +222,7 @@ h1 em, h2 em {
 .hero-cta { display: flex; flex-wrap: wrap; gap: 0.9rem; }
 
 .hero-photo { flex: 1 1 320px; min-width: 0; max-width: 440px; margin: 0 auto 2rem; position: relative; }
-.hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; }
+.hero-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; }
 .hero-photo figcaption {
   position: absolute;
   left: -1.75rem;
