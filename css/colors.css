@@ -17,6 +17,12 @@
   --color-gold: #c9a23f;
   --color-gold-deep: #a3812c;
   --color-gold-soft: #f3e9cd;
+  --color-gold-light: #e2c36f;
+  --color-gold-text: #87681f;   /* gold dark enough for small text on paper (4.5:1+) */
+
+  /* Night tones for the hero, dark bands and track cards */
+  --color-plum-night: #2e1a42;
+  --color-navy: #23396e;
 
   /* Neutrals */
   --color-ink: #231f20;

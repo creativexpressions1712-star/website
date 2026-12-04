@@ -24,15 +24,14 @@
     </a>
 
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-      <a href="#home" data-i18n="nav_home">Home</a>
       <a href="#about" data-i18n="nav_about">Over mij</a>
       <a href="#styles" data-i18n="nav_styles">Dansstijlen</a>
-      <a href="#schedule" data-i18n="nav_schedule">Rooster</a>
+      <a href="#schedule" data-i18n="nav_schedule">Rooster &amp; prijzen</a>
       <a href="#calendar" data-i18n="nav_calendar">Kalender</a>
       <!-- Videos nav link hidden until real video content is ready (issue #8) -->
       <!-- <a href="#videos" data-i18n="nav_videos">Video's</a> -->
       <a href="#contact" data-i18n="nav_contact">Contact</a>
-      <a href="#signup" class="btn btn-outline" data-i18n="nav_signup" style="padding:0.55rem 1.2rem;">Aanmelden</a>
+      <a href="#signup" class="nav-signup" data-i18n="nav_signup">Aanmelden</a>
     </nav>
 
     <div class="header-actions">
@@ -40,6 +39,7 @@
         <button type="button" data-lang="nl" aria-pressed="true">NL</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
+      <a href="#signup" class="btn btn-dark header-cta" data-i18n="nav_signup">Aanmelden</a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
@@ -53,179 +53,141 @@
   <section class="hero" id="home">
     <div class="container hero-container">
       <div class="hero-copy">
-        <div class="eyebrow-row hero-eyebrow">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="hero_eyebrow">Christelijke dansschool</span>
-        </div>
-        <p class="hero-brand">CreativeXpressions</p>
-        <h1>
-          <span data-i18n="hero_title_pre">Soul</span> <em>&amp;</em> <span data-i18n="hero_title_post">Body</span>
-        </h1>
-        <p class="lead" data-i18n="hero_lead">Professionele danstechniek en oprechte aanbidding, samen op de vloer. CreativeXpressions biedt christelijke danslessen voor kinderen, jongeren, volwassenen en senioren.</p>
+        <p class="hero-badge" data-i18n="hero_badge">Lessen starten 5 januari 2027 · Operetteweg 41</p>
+        <h1><span data-i18n="hero_h1_pre">Dans met je</span> <em data-i18n="hero_h1_em">hele hart</em></h1>
+        <p class="lead" data-i18n="hero_lead">CreativeXpressions is een christelijke dansschool waar professionele techniek en oprechte aanbidding samenkomen. Voor kinderen, jongeren, volwassenen en senioren.</p>
         <div class="hero-cta">
-          <a href="#signup" class="btn btn-primary" data-i18n="hero_cta_signup">Meld je aan voor een les</a>
-          <a href="#schedule" class="btn btn-ghost" data-i18n="hero_cta_schedule">Bekijk het rooster</a>
-        </div>
-        <div class="hero-quote">
-          <p data-i18n="hero_quote">“Ik wil mensen zien dansen en genieten op muziek die opbouwt en hoop geeft.”</p>
-          <cite data-i18n="hero_quote_cite">— Nadia Conner, CreativeXpressions</cite>
+          <a href="#signup" class="btn btn-primary" data-i18n="hero_cta_signup">Meld je aan voor een proefles</a>
+          <a href="#schedule" class="btn btn-ghost" data-i18n="hero_cta_schedule">Bekijk rooster &amp; prijzen</a>
         </div>
       </div>
+      <figure class="hero-photo">
+        <img src="images/founder-nadia-conner.jpg" alt="Nadia Conner, oprichter van CreativeXpressions">
+        <figcaption>
+          <p data-i18n="hero_quote">“Ik wil mensen zien dansen op muziek die opbouwt en hoop geeft.”</p>
+          <cite data-i18n="hero_quote_cite">Nadia Conner, oprichter</cite>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-
-  <!-- ===================== ABOUT ===================== -->
-  <section id="about">
-    <div class="container">
-      <div class="about-story">
-        <figure class="about-photo">
-          <img src="images/founder-nadia-conner.jpg" alt="Nadia Conner, oprichter van CreativeXpressions" loading="lazy">
-        </figure>
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="about_eyebrow">Mijn verhaal</span>
-        </div>
-        <h2 data-i18n="about_title">Waarom CreativeXpressions bestaat</h2>
-        <p data-i18n="about_p1">Als klein meisje wilde ik heel graag turnen. Op St. Maarten, waar ik opgroeide, waren er op de Nederlandse kant van het eiland geen turnscholen. Daarom heeft mijn moeder mij op dansles gezet en vanaf dat moment was ik niet te stoppen. Ik begon al heel vroeg met assisteren tijdens de lessen en gaf vanaf mijn zestiende les. Tot de dag van vandaag is dit wat ik wil doen.</p>
-        <p data-i18n="about_p2">Ik ben in de kerk opgegroeid en daar was niet veel sprake van dans, niet op het niveau dat ik gewend was. Het is iets dat ik zelf altijd miste, en al vanaf kinds af aan was dit een droom. Ik wil dat mensen de ruimte hebben om met dans en geloof samen bezig te zijn.</p>
-        <blockquote>
-          <p data-i18n="about_quote" class="font-soul">Ik heb bijna mijn hele leven last gehad van zware astma en had mijn droom om mijn eigen dansschool te hebben opgegeven. Maar de afgelopen twee jaar gaat het ontzettend goed met mijn gezondheid, dus met veel steun en geloof pak ik het weer op.</p>
-        </blockquote>
-        <p data-i18n="about_p3">CreativeXpressions is ontstaan vanuit mijn passie voor dans, geloof en het verlangen om mensen een veilige plek te bieden waar zij zichzelf mogen uiten. Ik leer dansers om bewust, veilig en met respect met hun lichaam om te gaan &mdash; als een geschenk, een tempel. Geen prestatiedruk, geen uiterlijk, geen competitie: wel techniek, gezondheid, persoonlijke expressie en geloofsbeleving.</p>
+  <!-- ===================== QUICK FACTS ===================== -->
+  <section class="facts" aria-label="In het kort">
+    <div class="container facts-grid">
+      <div class="fact">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <div><p class="fact-title" data-i18n="fact_1_t">Dinsdag &amp; donderdag</p><p data-i18n="fact_1_d">Vaste lesavonden</p></div>
       </div>
-
-      <div>
-        <h3 style="margin-top:0;" data-i18n="balance_title">De Soul &amp; Body-balans</h3>
-        <div class="balance-cards">
-          <div class="balance-card">
-            <span class="icon">01</span>
-            <div>
-              <h3 data-i18n="balance_1_title">Techniek & gezondheid</h3>
-              <p data-i18n="balance_1_text">Elke les start met een warming-up gericht op techniek, mobiliteit en blessurepreventie.</p>
-            </div>
-          </div>
-          <div class="balance-card">
-            <span class="icon">02</span>
-            <div>
-              <h3 data-i18n="balance_2_title">Geloofsbeleving</h3>
-              <p data-i18n="balance_2_text">Na de warming-up werken we aan Bijbelse dansinterpretatie en choreografie.</p>
-            </div>
-          </div>
-          <div class="balance-card">
-            <span class="icon">03</span>
-            <div>
-              <h3 data-i18n="balance_3_title">Een veilige plek</h3>
-              <p data-i18n="balance_3_text">Geen oordeel, geen prestatie-angst. Leerlingen dansen vanuit hun hart.</p>
-            </div>
-          </div>
-        </div>
+      <div class="fact">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2 1-3.5 2-4 2.5 0 4 1.8 4 4"/></svg>
+        <div><p class="fact-title" data-i18n="fact_2_t">Vanaf 2 jaar</p><p data-i18n="fact_2_d">Peuters tot volwassenen</p></div>
+      </div>
+      <div class="fact">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 7.5A6 6 0 1 0 17 16.5M4 10.5h9M4 13.5h9"/></svg>
+        <div><p class="fact-title" data-i18n="fact_3_t">Vanaf €24 per maand</p><p data-i18n="fact_3_d">Per leeftijdsgroep</p></div>
+      </div>
+      <div class="fact">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+        <div><p class="fact-title" data-i18n="fact_4_t">Christelijke muziek</p><p data-i18n="fact_4_d">Worship, gospel, Afrobeats</p></div>
       </div>
     </div>
   </section>
 
   <!-- ===================== DANCE STYLES ===================== -->
-  <section id="styles" class="section-alt">
+  <section id="styles">
     <div class="container">
-      <div class="section-head center">
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="styles_eyebrow">Het aanbod</span>
-        </div>
-        <h2 data-i18n="styles_title">Twee avonden, twee werelden</h2>
-        <p data-i18n="styles_lead">Er wordt uitsluitend gedanst op christelijke muziek &mdash; van worship en gospel tot Christian hip-hop en Afrobeats.</p>
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="styles_eyebrow">Het aanbod</p>
+        <h2><span data-i18n="styles_title_pre">Twee avonden,</span> <em data-i18n="styles_title_em">twee werelden</em></h2>
+        <p data-i18n="styles_lead">Elke les begint met een warming-up voor techniek en blessurepreventie, daarna werken we aan Bijbelse dansinterpretatie en choreografie.</p>
       </div>
 
       <div class="tracks">
-        <div class="track-card tue">
-          <div class="day" data-i18n="tue_day">Dinsdag</div>
-          <h3 data-i18n="tue_title">Modern, Jazz & Lyrical Fusion</h3>
+        <article class="track-card tue">
+          <p class="day" data-i18n="tue_day">Dinsdag</p>
+          <h3 data-i18n="tue_title">Modern, Jazz &amp; Lyrical Fusion</h3>
+          <p class="desc" data-i18n="tue_desc">Vloeiende, expressieve dans op worship, gospel en jazz.</p>
           <ul>
-            <li>Modern</li><li>Jazz</li><li>Lyrical</li><li>Contemporary Fusion</li>
+            <li>Modern</li><li>Jazz</li><li>Lyrical</li><li>Contemporary</li>
           </ul>
-          <p class="music" data-i18n="tue_music">Muziek: worship, gospel, jazz</p>
-        </div>
-        <div class="track-card thu">
-          <div class="day" data-i18n="thu_day">Donderdag</div>
-          <h3 data-i18n="thu_title">Urban, Afro & Streetdance Fusion</h3>
+        </article>
+        <article class="track-card thu">
+          <p class="day" data-i18n="thu_day">Donderdag</p>
+          <h3 data-i18n="thu_title">Urban, Afro &amp; Streetdance Fusion</h3>
+          <p class="desc" data-i18n="thu_desc">Energieke dans op Christian hip-hop, R&amp;B en Afrobeats.</p>
           <ul>
-            <li>Urban</li><li>Afro</li><li>Hip-Hop</li><li>Streetdance</li>
+            <li>Urban</li><li>Afro</li><li>Hip-hop</li><li>Streetdance</li>
           </ul>
-          <p class="music" data-i18n="thu_music">Muziek: Christian hip-hop, R&amp;B, Afrobeats</p>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- ===================== SCHEDULE + PRICES ===================== -->
-  <section id="schedule">
+  <section id="schedule" class="section-alt">
     <div class="container">
-      <div class="section-head">
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="schedule_eyebrow">Rooster & tarieven</span>
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow" data-i18n="schedule_eyebrow">Rooster &amp; prijzen</p>
+          <h2 data-i18n="schedule_title">Vind jouw les</h2>
         </div>
-        <h2 data-i18n="schedule_title">Lestijden per leeftijdsgroep</h2>
-        <p data-i18n="schedule_lead">Vaste lessen op dinsdag en donderdag. Kies je leeftijdsgroep en meld je hieronder aan.</p>
-        <p class="start-date-badge" data-i18n="schedule_start_date">Lessen starten op 5 januari 2027</p>
+        <p data-i18n="schedule_lead">Prijzen per maand. Kies je leeftijdsgroep en meld je aan voor een proefles.</p>
       </div>
 
-      <div class="schedule-tabs" role="tablist">
-        <button type="button" role="tab" aria-selected="true" data-target="panel-tue" data-i18n="tab_tue">Dinsdag</button>
-        <button type="button" role="tab" aria-selected="false" data-target="panel-thu" data-i18n="tab_thu">Donderdag</button>
-      </div>
-
-      <div class="schedule-table-wrap">
-        <div class="day-panel" id="panel-tue">
-          <table class="schedule-table">
-            <thead>
-              <tr>
-                <th data-i18n="th_time">Tijd</th>
-                <th data-i18n="th_class">Les</th>
-                <th data-i18n="th_age">Leeftijd</th>
-                <th data-i18n="th_rate">Tarieven per maand</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td class="time">10:00 – 10:30</td><td>Peuterdans</td><td>2–4</td><td>€24,00</td></tr>
-              <tr><td class="time">15:45 – 16:45</td><td>Fusion / Modern Jazz</td><td>4–8</td><td>€30,00</td></tr>
-              <tr><td class="time">16:45 – 17:45</td><td>Fusion / Modern Jazz</td><td>9–13</td><td>€30,00</td></tr>
-              <tr><td class="time">17:45 – 18:45</td><td>Fusion / Modern Jazz</td><td>14–18</td><td>€30,00</td></tr>
-              <tr><td class="time">20:00 – 21:00</td><td>Fusion / Modern Jazz</td><td>18+</td><td>€36,00</td></tr>
-            </tbody>
-          </table>
+      <div class="schedule-grid">
+        <div class="schedule-card tue">
+          <h3 data-i18n="tab_tue">Dinsdag</h3>
+          <div class="table-scroll">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="th_time">Tijd</th>
+                  <th scope="col" data-i18n="th_class">Les</th>
+                  <th scope="col" data-i18n="th_age">Leeftijd</th>
+                  <th scope="col" data-i18n="th_rate">Per maand</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="time">10:00–10:30</td><td>Peuterdans</td><td>2–4</td><td>€24,00</td></tr>
+                <tr><td class="time">15:45–16:45</td><td>Fusion / Modern Jazz</td><td>4–8</td><td>€30,00</td></tr>
+                <tr><td class="time">16:45–17:45</td><td>Fusion / Modern Jazz</td><td>9–13</td><td>€30,00</td></tr>
+                <tr><td class="time">17:45–18:45</td><td>Fusion / Modern Jazz</td><td>14–18</td><td>€30,00</td></tr>
+                <tr><td class="time">20:00–21:00</td><td>Fusion / Modern Jazz</td><td>18+</td><td>€36,00</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
-        <div class="day-panel" id="panel-thu" hidden>
-          <table class="schedule-table">
-            <thead>
-              <tr>
-                <th data-i18n="th_time">Tijd</th>
-                <th data-i18n="th_class">Les</th>
-                <th data-i18n="th_age">Leeftijd</th>
-                <th data-i18n="th_rate">Tarieven per maand</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td class="time">10:00 – 10:30</td><td>Peuterdans</td><td>2–4</td><td>€24,00</td></tr>
-              <tr><td class="time">15:45 – 16:45</td><td>Fusion / Modern Jazz</td><td>4–8</td><td>€30,00</td></tr>
-              <tr><td class="time">16:45 – 17:45</td><td>Fusion / Modern Jazz</td><td>9–13</td><td>€30,00</td></tr>
-              <tr><td class="time">17:45 – 18:45</td><td>Fusion / Modern Jazz</td><td>14–18</td><td>€30,00</td></tr>
-            </tbody>
-          </table>
+        <div class="schedule-card thu">
+          <h3 data-i18n="tab_thu">Donderdag</h3>
+          <div class="table-scroll">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="th_time">Tijd</th>
+                  <th scope="col" data-i18n="th_class">Les</th>
+                  <th scope="col" data-i18n="th_age">Leeftijd</th>
+                  <th scope="col" data-i18n="th_rate">Per maand</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="time">10:00–10:30</td><td>Peuterdans</td><td>2–4</td><td>€24,00</td></tr>
+                <tr><td class="time">15:45–16:45</td><td>Fusion / Modern Jazz</td><td>4–8</td><td>€30,00</td></tr>
+                <tr><td class="time">16:45–17:45</td><td>Fusion / Modern Jazz</td><td>9–13</td><td>€30,00</td></tr>
+                <tr><td class="time">17:45–18:45</td><td>Fusion / Modern Jazz</td><td>14–18</td><td>€30,00</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
-
+      <p class="schedule-note"><span data-i18n="schedule_note">Geen les tijdens schoolvakanties.</span> <a href="#calendar" data-i18n="schedule_note_link">Bekijk de kalender</a></p>
     </div>
   </section>
 
   <!-- ===================== CALENDAR ===================== -->
-  <section id="calendar" class="section-alt">
+  <section id="calendar">
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="cal_eyebrow">Plan je les in</span>
-        </div>
+        <p class="eyebrow" data-i18n="cal_eyebrow">Plan je les in</p>
         <h2 data-i18n="cal_title">Kalender</h2>
         <p data-i18n="cal_lead">Onze vaste lesdagen zijn dinsdag en donderdag. Kijk in de kalender welke dag voor jouw leeftijdsgroep past.</p>
       </div>
@@ -248,15 +210,43 @@
     </div>
   </section>
 
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section-alt">
+    <div class="container about">
+      <div class="about-intro">
+        <p class="eyebrow" data-i18n="about_eyebrow">Mijn verhaal</p>
+        <h2 data-i18n="about_title">Waarom CreativeXpressions bestaat</h2>
+        <blockquote>
+          <p data-i18n="about_quote">“Ik had mijn droom van een eigen dansschool bijna opgegeven. Met veel steun en geloof pak ik het nu weer op.”</p>
+        </blockquote>
+      </div>
+      <div class="about-story">
+        <p data-i18n="about_p1">Als klein meisje op St. Maarten wilde ik turnen, maar er waren geen turnscholen. Mijn moeder zette me op dansles en vanaf dat moment was ik niet meer te stoppen. Vanaf mijn zestiende gaf ik zelf les.</p>
+        <p data-i18n="about_p2">In de kerk waar ik opgroeide was weinig ruimte voor dans. Dat heb ik altijd gemist. Bij CreativeXpressions leer je bewust, veilig en met respect met je lichaam om te gaan. Geen prestatiedruk of competitie, wel techniek, gezondheid en geloofsbeleving.</p>
+        <div class="balance-cards">
+          <div class="balance-card">
+            <h3 data-i18n="balance_1_title">Techniek &amp; gezondheid</h3>
+            <p data-i18n="balance_1_text">Warming-up voor mobiliteit en blessurepreventie.</p>
+          </div>
+          <div class="balance-card">
+            <h3 data-i18n="balance_2_title">Geloofsbeleving</h3>
+            <p data-i18n="balance_2_text">Bijbelse dansinterpretatie en choreografie.</p>
+          </div>
+          <div class="balance-card">
+            <h3 data-i18n="balance_3_title">Een veilige plek</h3>
+            <p data-i18n="balance_3_text">Geen oordeel. Je danst vanuit je hart.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== VIDEOS ===================== -->
   <!-- Hidden until real video content is ready (issue #8) — remove `hidden` to bring back -->
   <section id="videos" hidden>
     <div class="container">
       <div class="section-head">
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="videos_eyebrow">Bekijk & beleef</span>
-        </div>
+        <p class="eyebrow" data-i18n="videos_eyebrow">Bekijk &amp; beleef</p>
         <h2 data-i18n="videos_title">Video's</h2>
         <p data-i18n="videos_lead">Een impressie van onze lessen, choreografieën en optredens op YouTube.</p>
       </div>
@@ -298,66 +288,64 @@
   </section>
 
   <!-- ===================== SIGN UP ===================== -->
-  <section id="signup" class="section-alt">
-    <div class="container signup">
-      <div class="signup-info">
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="signup_eyebrow">Doe mee</span>
+  <section id="signup" class="signup-section">
+    <div class="container">
+      <div class="signup">
+        <div class="signup-info">
+          <h2><span data-i18n="signup_title_pre">Kom een</span> <em data-i18n="signup_title_em">proefles</em> <span data-i18n="signup_title_post">meedansen</span></h2>
+          <p data-i18n="signup_lead">Meld je aan en we nemen binnen twee werkdagen contact op om je in de juiste groep te plaatsen.</p>
+          <ol class="signup-steps">
+            <li><span class="num">1</span><div><p class="step-title" data-i18n="signup_step1_t">Vul je gegevens in</p><p data-i18n="signup_step1_d">Naam, contact en leeftijd van de danser.</p></div></li>
+            <li><span class="num">2</span><div><p class="step-title" data-i18n="signup_step2_t">Kies je dag</p><p data-i18n="signup_step2_d">Dinsdag of donderdag, passend bij de leeftijd.</p></div></li>
+            <li><span class="num">3</span><div><p class="step-title" data-i18n="signup_step3_t">Wij bevestigen je plek</p><p data-i18n="signup_step3_d">Inclusief de eerstvolgende startdatum.</p></div></li>
+          </ol>
         </div>
-        <h2 data-i18n="signup_title">Meld je aan voor een proefles</h2>
-        <p data-i18n="signup_lead">Vul het formulier in en we nemen binnen twee werkdagen contact met je op om je in te delen in de juiste groep.</p>
-        <ul class="signup-steps">
-          <li><span class="num">1</span><div><h4 style="margin:0 0 0.2rem;" data-i18n="signup_step1_t">Vul je gegevens in</h4><p data-i18n="signup_step1_d">Naam, contactgegevens en de leeftijd van de danser.</p></div></li>
-          <li><span class="num">2</span><div><h4 style="margin:0 0 0.2rem;" data-i18n="signup_step2_t">Kies je dag en les</h4><p data-i18n="signup_step2_d">Dinsdag (Modern/Jazz) of donderdag (Fusion), passend bij de leeftijdsgroep.</p></div></li>
-          <li><span class="num">3</span><div><h4 style="margin:0 0 0.2rem;" data-i18n="signup_step3_t">Wij nemen contact op</h4><p data-i18n="signup_step3_d">We bevestigen je plek en de eerstvolgende startdatum.</p></div></li>
-        </ul>
-      </div>
 
-      <div class="form-card">
-        <form id="signup-form" novalidate>
-          <div class="form-grid">
-            <div class="field full">
-              <label for="su-name" data-i18n="form_name">Volledige naam <span class="req">*</span></label>
-              <input type="text" id="su-name" name="name" required autocomplete="name">
-              <div class="error-msg" role="alert"></div>
+        <div class="form-card">
+          <form id="signup-form" novalidate>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="su-name"><span data-i18n="form_name">Volledige naam</span> <span class="req">*</span></label>
+                <input type="text" id="su-name" name="name" required autocomplete="name">
+                <div class="error-msg" role="alert"></div>
+              </div>
+              <div class="field">
+                <label for="su-email"><span data-i18n="form_email">E-mailadres</span> <span class="req">*</span></label>
+                <input type="email" id="su-email" name="email" required autocomplete="email">
+                <div class="error-msg" role="alert"></div>
+              </div>
+              <div class="field">
+                <label for="su-phone"><span data-i18n="form_phone">Telefoonnummer</span> <span class="req">*</span></label>
+                <input type="tel" id="su-phone" name="phone" required autocomplete="tel">
+                <div class="error-msg" role="alert"></div>
+              </div>
+              <div class="field">
+                <label for="su-age"><span data-i18n="form_age">Leeftijd danser</span> <span class="req">*</span></label>
+                <input type="number" id="su-age" name="age" min="2" max="99" required>
+                <div class="error-msg" role="alert"></div>
+              </div>
+              <div class="field">
+                <label for="su-day"><span data-i18n="form_day">Voorkeursdag</span> <span class="req">*</span></label>
+                <select id="su-day" name="day" required>
+                  <option value="tuesday" data-i18n="form_day_tue">Dinsdag — Modern/Jazz Fusion</option>
+                  <option value="thursday" data-i18n="form_day_thu">Donderdag — Urban/Afro Fusion</option>
+                </select>
+                <div class="error-msg" role="alert"></div>
+              </div>
+              <div class="field full">
+                <label for="su-message" data-i18n="form_message">Bericht (optioneel)</label>
+                <textarea id="su-message" name="message" data-i18n-ph="form_message_ph" placeholder="Vertel ons iets over de danser of stel een vraag..."></textarea>
+              </div>
             </div>
-            <div class="field">
-              <label for="su-email" data-i18n="form_email">E-mailadres <span class="req">*</span></label>
-              <input type="email" id="su-email" name="email" required autocomplete="email">
-              <div class="error-msg" role="alert"></div>
+            <div class="checkbox-field">
+              <input type="checkbox" id="su-consent" name="consent" required>
+              <label for="su-consent" data-i18n="form_consent">Ik geef toestemming om benaderd te worden over de lessen en het aanmeldproces.</label>
             </div>
-            <div class="field">
-              <label for="su-phone" data-i18n="form_phone">Telefoonnummer <span class="req">*</span></label>
-              <input type="tel" id="su-phone" name="phone" required autocomplete="tel">
-              <div class="error-msg" role="alert"></div>
-            </div>
-            <div class="field">
-              <label for="su-age" data-i18n="form_age">Leeftijd danser <span class="req">*</span></label>
-              <input type="number" id="su-age" name="age" min="2" max="99" required>
-              <div class="error-msg" role="alert"></div>
-            </div>
-            <div class="field">
-              <label for="su-day" data-i18n="form_day">Voorkeursdag <span class="req">*</span></label>
-              <select id="su-day" name="day" required>
-                <option value="tuesday" data-i18n="form_day_tue">Dinsdag — Modern/Jazz Fusion</option>
-                <option value="thursday" data-i18n="form_day_thu">Donderdag — Urban/Afro Fusion</option>
-              </select>
-              <div class="error-msg" role="alert"></div>
-            </div>
-            <div class="field full">
-              <label for="su-message" data-i18n="form_message">Bericht (optioneel)</label>
-              <textarea id="su-message" name="message" data-i18n-ph="form_message_ph" placeholder="Vertel ons iets over de danser of stel een vraag..."></textarea>
-            </div>
-          </div>
-          <div class="checkbox-field">
-            <input type="checkbox" id="su-consent" name="consent" required>
-            <label for="su-consent" data-i18n="form_consent">Ik geef toestemming om benaderd te worden over de lessen en het aanmeldproces.</label>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block" data-i18n="form_submit_signup">Verstuur aanmelding</button>
-          <p class="form-note" data-i18n="form_required">* Verplicht veld</p>
-          <div class="form-status" id="signup-status" role="status"></div>
-        </form>
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="form_submit_signup">Verstuur aanmelding</button>
+            <p class="form-note" data-i18n="form_required">* Verplicht veld</p>
+            <div class="form-status" id="signup-status" role="status"></div>
+          </form>
+        </div>
       </div>
     </div>
   </section>
@@ -366,52 +354,31 @@
   <section id="contact">
     <div class="container contact">
       <div>
-        <div class="eyebrow-row">
-          <span class="dash"></span>
-          <span class="eyebrow" data-i18n="contact_eyebrow">Contact</span>
-        </div>
+        <p class="eyebrow" data-i18n="contact_eyebrow">Contact</p>
         <h2 data-i18n="contact_title">Neem contact op</h2>
-        <p data-i18n="contact_lead">Vragen over de lessen, workshops of samenwerkingen? Stuur een bericht.</p>
+        <p class="contact-lead" data-i18n="contact_lead">Vragen over de lessen, workshops of samenwerkingen? Stuur een bericht.</p>
 
         <div class="contact-details">
           <div class="contact-item">
-            <span class="icon">&#128205;</span>
+            <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
             <div>
-              <h4 data-i18n="contact_loc_title">Locatie</h4>
+              <h3 data-i18n="contact_loc_title">Locatie</h3>
               <p data-i18n="contact_loc_text">Operetteweg 41</p>
             </div>
           </div>
           <div class="contact-item">
-            <span class="icon">&#128197;</span>
+            <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
             <div>
-              <h4 data-i18n="contact_hours_title">Lesdagen</h4>
-              <p data-i18n="contact_hours_text">Dinsdag & donderdag, 10:00 – 22:00</p>
+              <h3 data-i18n="contact_hours_title">Lesdagen</h3>
+              <p data-i18n="contact_hours_text">Dinsdag &amp; donderdag, 10:00 – 21:00</p>
             </div>
           </div>
           <div class="contact-item">
-            <span class="icon">&#9993;</span>
+            <span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
             <div>
-              <h4 data-i18n="contact_email_title">E-mail</h4>
+              <h3 data-i18n="contact_email_title">E-mail</h3>
               <p><a href="mailto:creativexpressions1712@gmail.com">creativexpressions1712@gmail.com</a></p>
             </div>
-          </div>
-        </div>
-
-        <div class="share-row">
-          <span class="label" data-i18n="share_label">Deel deze pagina</span>
-          <div class="share-buttons">
-            <a class="share-btn" data-share="facebook" target="_blank" rel="noopener" aria-label="Share on Facebook">
-              <svg viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.5l.5-3h-3V8.4c0-.87.24-1.46 1.5-1.46H16.5V4.3c-.27-.04-1.18-.11-2.24-.11-2.22 0-3.74 1.36-3.74 3.85V10.5H8v3h2.52V21h3z"/></svg>
-            </a>
-            <a class="share-btn" data-share="whatsapp" target="_blank" rel="noopener" aria-label="Share on WhatsApp">
-              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
-            </a>
-            <a class="share-btn" data-share="linkedin" target="_blank" rel="noopener" aria-label="Share on LinkedIn">
-              <svg viewBox="0 0 24 24"><path d="M6.9 8.4H3.6V20h3.3V8.4zM5.3 3.5a1.9 1.9 0 1 0 0 3.9 1.9 1.9 0 0 0 0-3.9zM20.4 20h-3.3v-6.1c0-1.5-.5-2.5-1.8-2.5-1 0-1.6.7-1.9 1.3-.1.2-.1.6-.1.9V20H10s.1-10.6 0-11.6h3.3v1.7c.4-.7 1.2-1.7 3-1.7 2.2 0 3.9 1.4 3.9 4.5V20z"/></svg>
-            </a>
-            <a class="share-btn" data-share="email" aria-label="Share by email">
-              <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2 7.6 6.2L19.6 7H4.4zM4 8.4V18h16V8.4l-8 6.5-8-6.5z"/></svg>
-            </a>
           </div>
         </div>
       </div>
@@ -419,26 +386,26 @@
       <div class="form-card">
         <form id="contact-form" novalidate>
           <div class="field">
-            <label for="c-name" data-i18n="form_name">Volledige naam <span class="req">*</span></label>
+            <label for="c-name"><span data-i18n="form_name">Volledige naam</span> <span class="req">*</span></label>
             <input type="text" id="c-name" name="name" required autocomplete="name">
             <div class="error-msg" role="alert"></div>
           </div>
           <div class="field">
-            <label for="c-email" data-i18n="form_email">E-mailadres <span class="req">*</span></label>
+            <label for="c-email"><span data-i18n="form_email">E-mailadres</span> <span class="req">*</span></label>
             <input type="email" id="c-email" name="email" required autocomplete="email">
             <div class="error-msg" role="alert"></div>
           </div>
           <div class="field">
-            <label for="c-subject" data-i18n="form_subject">Onderwerp <span class="req">*</span></label>
+            <label for="c-subject"><span data-i18n="form_subject">Onderwerp</span> <span class="req">*</span></label>
             <input type="text" id="c-subject" name="subject" required>
             <div class="error-msg" role="alert"></div>
           </div>
           <div class="field">
-            <label for="c-message" data-i18n="form_contact_message">Bericht <span class="req">*</span></label>
+            <label for="c-message"><span data-i18n="form_contact_message">Bericht</span> <span class="req">*</span></label>
             <textarea id="c-message" name="message" required data-i18n-ph="form_contact_message_ph" placeholder="Waar kunnen we je mee helpen?"></textarea>
             <div class="error-msg" role="alert"></div>
           </div>
-          <button type="submit" class="btn btn-primary btn-block" data-i18n="form_submit_contact">Verstuur bericht</button>
+          <button type="submit" class="btn btn-dark btn-block" data-i18n="form_submit_contact">Verstuur bericht</button>
           <div class="form-status" id="contact-status" role="status"></div>
         </form>
       </div>
@@ -456,16 +423,15 @@
         <p data-i18n="footer_tagline">Christelijke danslessen waar techniek, expressie en geloof samenkomen.</p>
       </div>
       <div>
-        <h5 data-i18n="footer_menu">Menu</h5>
-        <ul>
-          <li><a href="#about" data-i18n="nav_about">Over mij</a></li>
-          <li><a href="#schedule" data-i18n="footer_classes">Lessen</a></li>
-          <li><a href="#calendar" data-i18n="nav_calendar">Kalender</a></li>
-          <li><a href="#signup" data-i18n="nav_signup">Aanmelden</a></li>
-        </ul>
+        <h2 class="footer-head" data-i18n="footer_visit">Bezoek</h2>
+        <p>Operetteweg 41<br><span data-i18n="footer_hours">Di &amp; do, 10:00–21:00</span></p>
       </div>
       <div>
-        <h5 data-i18n="footer_follow">Volg ons</h5>
+        <h2 class="footer-head" data-i18n="contact_eyebrow">Contact</h2>
+        <p><a href="mailto:creativexpressions1712@gmail.com">creativexpressions1712@gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-head" data-i18n="footer_follow">Volg ons</h2>
         <ul>
           <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
